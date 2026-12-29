@@ -2,9 +2,9 @@ const express = require('express');
  app = express();        // creating a server using express.
 
 
-app.get('/', (req, res) => {
+app.get('/about', (req, res) => {
     res.send('Hello World');
-});                                //seading a response to the client . 
+});                                //seading a response to the client in about route.
 
 
 
